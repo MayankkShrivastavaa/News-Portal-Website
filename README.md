@@ -1,14 +1,14 @@
-# NewsSphere
+# News Hub
 
 **A clean, responsive news discovery experience built with React.**
 
-NewsSphere brings headlines from news publishers into one place. Browse by topic, search for a subject, preview a story, and continue to the original publisher to read the full article.
+News Hub brings headlines from news publishers into one place. Browse by topic, search for a subject, preview a story, and continue to the original publisher to read the full article.
 
 ---
 
 ## Project overview
 
-NewsSphere is a frontend project focused on presenting news in a clear, easy-to-use interface. It retrieves article data from the [GNews API](https://gnews.io/) and displays article previews with source and publication details.
+News Hub is a frontend project focused on presenting news in a clear, easy-to-use interface. It retrieves article data from the [GNews API](https://gnews.io/) and displays article previews with source and publication details.
 
 The project is built as a single-page application. React Router handles navigation, and Tailwind CSS is used for the responsive layouts and styling.
 
@@ -89,7 +89,7 @@ Vite prints the local address in the terminal after the server starts.
 
 ## Article previews and API notes
 
-NewsSphere displays the article information returned by GNews and links to the publisher for the complete story. The amount of article text available depends on the GNews plan; the Free plan returns up to 250 characters of article content. See the [GNews pricing and plan details](https://gnews.io/pricing) before deploying or changing API usage.
+News Hub displays the article information returned by GNews and links to the publisher for the complete story. The amount of article text available depends on the GNews plan; the Free plan returns up to 250 characters of article content. See the [GNews pricing and plan details](https://gnews.io/pricing) before deploying or changing API usage.
 
 The Free plan also limits browser CORS access to localhost. A deployed frontend may need a server-side proxy or a plan that allows requests from the deployed origin. See the [GNews documentation](https://docs.gnews.io/).
 
@@ -110,4 +110,4 @@ public/           Static icons and favicon
 
 ## Content and attribution
 
-NewsSphere is a news browsing interface, not an original publisher. Article previews, images, and source details come from GNews. Full stories remain on their original publishers’ websites.
+News Hub is a news browsing interface, not an original publisher. Article previews, images, and source details come from GNews. Full stories remain on their original publishers’ websites.
