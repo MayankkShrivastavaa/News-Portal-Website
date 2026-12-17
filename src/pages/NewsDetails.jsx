@@ -127,7 +127,7 @@ const NewsDetails = () => {
                 {article.source?.name || "News publisher"}
               </h2>
               <p className="mt-3 text-sm leading-6 text-gray-600">
-                NewsHub provides a short preview. Continue to the publisher for
+                NewsSphere provides a short preview. Continue to the publisher for
                 the complete article.
               </p>
 

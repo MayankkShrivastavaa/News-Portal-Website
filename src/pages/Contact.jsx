@@ -1,18 +1,28 @@
-import { useState } from "react";
+import { FaEnvelope, FaMapMarkerAlt, FaPhone } from "react-icons/fa";
+
+const contactEmail = "editorial@newssphere.example";
+const contactPhone = "+91 11 0000 0100";
 
 function Contact() {
-  const [showDemoMessage, setShowDemoMessage] = useState(false);
-
   const handleSubmit = (event) => {
     event.preventDefault();
-    setShowDemoMessage(true);
+
+    const formData = new FormData(event.currentTarget);
+    const subject = encodeURIComponent(
+      `NewsSphere enquiry: ${formData.get("reason")}`,
+    );
+    const message = encodeURIComponent(
+      `Name: ${formData.get("name")}\nEmail: ${formData.get("email")}\n\n${formData.get("message")}`,
+    );
+
+    window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${message}`;
   };
 
   return (
     <main className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       <section className="mb-10 text-center">
         <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-red-600">
-          Contact NewsHub
+          Contact NewsSphere
         </p>
         <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
           We welcome your feedback.
@@ -35,7 +45,7 @@ function Contact() {
             <div>
               <h3 className="font-semibold text-gray-900">Feedback</h3>
               <p className="mt-1 text-gray-600">
-                Suggestions that could make NewsHub easier to use.
+                Suggestions that could make NewsSphere easier to use.
               </p>
             </div>
             <div>
@@ -49,6 +59,35 @@ function Contact() {
               <p className="mt-1 text-gray-600">
                 Tell us what went wrong and which page or feature you were using.
               </p>
+            </div>
+          </div>
+
+          <div className="mt-8 border-t border-gray-200 pt-6">
+            <h2 className="text-xl font-bold text-gray-900">Newsroom contact</h2>
+            <div className="mt-5 space-y-4 text-gray-600">
+              <div className="flex items-start gap-3">
+                <FaMapMarkerAlt aria-hidden="true" className="mt-1 text-red-600" />
+                <p>
+                  NewsSphere Media House<br />
+                  24 Editorial Avenue<br />
+                  New Delhi, India 110001
+                </p>
+              </div>
+              <div className="flex items-center gap-3">
+                <FaPhone aria-hidden="true" className="text-red-600" />
+                <a className="transition hover:text-red-600" href="tel:+911100000100">
+                  {contactPhone}
+                </a>
+              </div>
+              <div className="flex items-center gap-3">
+                <FaEnvelope aria-hidden="true" className="text-red-600" />
+                <a
+                  className="break-all transition hover:text-red-600"
+                  href={`mailto:${contactEmail}`}
+                >
+                  {contactEmail}
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -91,13 +130,13 @@ function Contact() {
             <select
               id="reason"
               name="reason"
-              defaultValue="feedback"
+              defaultValue="Feedback or suggestion"
               className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-800 outline-none transition focus:border-red-600 focus:ring-2 focus:ring-red-100"
             >
-              <option value="feedback">Feedback or suggestion</option>
-              <option value="correction">Article correction</option>
-              <option value="technical">Technical issue</option>
-              <option value="other">Other</option>
+              <option>Feedback or suggestion</option>
+              <option>Article correction</option>
+              <option>Technical issue</option>
+              <option>Other</option>
             </select>
           </div>
 
@@ -108,29 +147,19 @@ function Contact() {
             <textarea
               id="message"
               name="message"
-              rows="5"
+              rows="7"
               minLength="10"
               required
               className="w-full resize-y rounded-lg border border-gray-300 px-4 py-3 text-gray-800 outline-none transition focus:border-red-600 focus:ring-2 focus:ring-red-100"
             />
           </div>
 
-          <p className="rounded-lg bg-gray-50 px-4 py-3 text-sm leading-6 text-gray-600">
-            This contact form is a frontend demo. Messages are not sent or stored.
-          </p>
-
           <button
             type="submit"
             className="rounded-lg bg-red-600 px-6 py-3 font-semibold text-white transition hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-600 focus:ring-offset-2"
           >
-            Submit feedback
+            Prepare email
           </button>
-
-          {showDemoMessage && (
-            <p role="status" aria-live="polite" className="text-sm font-medium text-gray-700">
-              Your message has not been sent. This demo form is not connected to a service yet.
-            </p>
-          )}
         </form>
       </section>
     </main>

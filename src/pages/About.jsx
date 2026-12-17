@@ -11,13 +11,13 @@ function About() {
     <main className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       <section className="rounded-2xl bg-red-600 px-6 py-14 text-center text-white sm:px-12">
         <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-red-100">
-          About NewsHub
+          About NewsSphere
         </p>
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
           News, made easier to follow.
         </h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-white/90">
-          NewsHub brings headlines together in one place, so you can browse the
+          NewsSphere brings headlines together in one place, so you can browse the
           topics you care about and find stories worth reading.
         </p>
       </section>
@@ -63,7 +63,7 @@ function About() {
               Read from the source
             </h3>
             <p className="mt-2 leading-6 text-gray-600">
-              NewsHub displays article previews and source details. The full
+              NewsSphere displays article previews and source details. The full
               stories belong to their original publishers.
             </p>
           </article>
@@ -75,9 +75,9 @@ function About() {
           Where the stories come from
         </h2>
         <p className="mt-3 max-w-3xl leading-7 text-gray-600">
-          NewsHub uses the GNews API to discover articles from news publishers.
+          NewsSphere uses the GNews API to discover articles from news publishers.
           Headlines, summaries, images, and publication details are provided by
-          that service. NewsHub is a news browsing project, not a publisher or
+          that service. NewsSphere is a news browsing project, not a publisher or
           newsroom.
         </p>
       </section>

@@ -113,7 +113,7 @@ const Home = () => {
         </style>
 
         <h1 className="animate-hero-title text-4xl sm:text-5xl font-extrabold text-white mb-4 tracking-tight">
-          Welcome To News Portal
+          Welcome to NewsSphere
         </h1>
 
         <p className="animate-hero-subtitle font-bold text-xl sm:text-2xl text-white/90 mb-8 max-w-2xl mx-auto">

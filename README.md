@@ -1,14 +1,14 @@
-# NewsHub
+# NewsSphere
 
 **A clean, responsive news discovery experience built with React.**
 
-NewsHub brings headlines from news publishers into one place. Browse by topic, search for a subject, preview a story, and continue to the original publisher to read the full article.
+NewsSphere brings headlines from news publishers into one place. Browse by topic, search for a subject, preview a story, and continue to the original publisher to read the full article.
 
 ---
 
 ## Project overview
 
-NewsHub is a frontend project focused on presenting news in a clear, easy-to-use interface. It retrieves article data from the [GNews API](https://gnews.io/) and displays article previews with source and publication details.
+NewsSphere is a frontend project focused on presenting news in a clear, easy-to-use interface. It retrieves article data from the [GNews API](https://gnews.io/) and displays article previews with source and publication details.
 
 The project is built as a single-page application. React Router handles navigation, and Tailwind CSS is used for the responsive layouts and styling.
 
@@ -21,7 +21,7 @@ The project is built as a single-page application. React Router handles navigati
 | Search | Find articles by keyword. |
 | Article preview | View an article’s image, headline, publisher, publication date, and available preview text. |
 | Original article link | Open the full story on its publisher’s website. |
-| Informational pages | Read about NewsHub or use the contact form demo. |
+| Informational pages | Read about NewsSphere or contact the newsroom. |
 | Responsive layout | Use the site on mobile, tablet, and desktop screens. |
 
 ## Pages
@@ -30,8 +30,8 @@ The project is built as a single-page application. React Router handles navigati
 | --- | --- |
 | `/` | Home, headlines, categories, and search |
 | `/news/:id` | Article preview and link to the original publisher |
-| `/about` | About NewsHub and its news sources |
-| `/contact` | Feedback form demonstration |
+| `/about` | About NewsSphere and its news sources |
+| `/contact` | Newsroom contact details and feedback form |
 
 ## Technology
 
@@ -89,11 +89,11 @@ Vite prints the local address in the terminal after the server starts.
 
 ## Article previews and API notes
 
-NewsHub displays the article information returned by GNews and links to the publisher for the complete story. The amount of article text available depends on the GNews plan; the Free plan returns up to 250 characters of article content. See the [GNews pricing and plan details](https://gnews.io/pricing) before deploying or changing API usage.
+NewsSphere displays the article information returned by GNews and links to the publisher for the complete story. The amount of article text available depends on the GNews plan; the Free plan returns up to 250 characters of article content. See the [GNews pricing and plan details](https://gnews.io/pricing) before deploying or changing API usage.
 
 The Free plan also limits browser CORS access to localhost. A deployed frontend may need a server-side proxy or a plan that allows requests from the deployed origin. See the [GNews documentation](https://docs.gnews.io/).
 
-The Contact page is currently a frontend demonstration. It validates the form in the browser, but messages are not sent or stored.
+The Contact form validates the visitor's details and opens a prefilled email draft in their email application.
 
 ## Project structure
 
@@ -110,4 +110,4 @@ public/           Static icons and favicon
 
 ## Content and attribution
 
-NewsHub is a news browsing interface, not a newsroom or original publisher. Article previews, images, and source details come from GNews. Full stories remain on their original publishers’ websites.
+NewsSphere is a news browsing interface, not an original publisher. Article previews, images, and source details come from GNews. Full stories remain on their original publishers’ websites.
